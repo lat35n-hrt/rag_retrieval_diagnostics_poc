@@ -1,0 +1,11 @@
+{
+  "doc_id": "wrangler_legacy_v3",
+  "title": "Wrangler v3 Notes (Legacy)",
+  "text": "Legacy note: In older setups, developers often relied on local state and different defaults. Some flags/behaviors that used to work may be deprecated or behave differently in newer versions. This doc intentionally represents older guidance to test outdated retrieval.",
+  "source_type": "blog",
+  "version_major": 3,
+  "published_at": "2023-06-01T00:00:00Z",
+  "tags": ["wrangler", "legacy", "v3"],
+  "chunk_chars": 900,
+  "overlap": 200
+}

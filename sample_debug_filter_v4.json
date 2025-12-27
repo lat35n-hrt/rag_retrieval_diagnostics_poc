@@ -1,0 +1,6 @@
+{
+  "query": "Which guidance should I prefer when wrangler v3 and v4 instructions conflict?",
+  "top_k": 6,
+  "source_type": "official_docs",
+  "version_major": 4
+}

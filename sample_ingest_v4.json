@@ -1,0 +1,11 @@
+{
+  "doc_id": "wrangler_current_v4",
+  "title": "Wrangler v4 Notes (Current)",
+  "text": "Current note: Wrangler v4 emphasizes clearer separation of environments and more explicit commands for deploying and accessing remote resources. When guidance differs between versions, prefer official documentation and newer published_at. This doc intentionally represents the newer guidance to test recency/version filtering.",
+  "source_type": "official_docs",
+  "version_major": 4,
+  "published_at": "2025-12-01T00:00:00Z",
+  "tags": ["wrangler", "current", "v4"],
+  "chunk_chars": 900,
+  "overlap": 200
+}

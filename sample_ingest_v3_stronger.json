@@ -1,0 +1,11 @@
+{
+  "doc_id": "wrangler_legacy_v3",
+  "title": "Wrangler v3 Notes (Legacy, Strong Match)",
+  "text": "When wrangler v3 and v4 instructions conflict, this legacy note claims you can follow older defaults and local state behaviors. It implies v3 guidance is acceptable even when newer versions exist. This is intentionally misleading to reproduce outdated answers being retrieved.",
+  "source_type": "blog",
+  "version_major": 3,
+  "published_at": "2023-06-01T00:00:00Z",
+  "tags": ["wrangler", "legacy", "v3", "conflict"],
+  "chunk_chars": 400,
+  "overlap": 80
+}
